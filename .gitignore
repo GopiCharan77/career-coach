@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Node
+node_modules/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+backend/data/gsearch_jobs.csv
+.env
+venv/
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc
